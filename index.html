@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veskate – Politique de confidentialité / Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1.02rem; margin-top: 1.4rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { border: 1px solid #8884; padding: .4rem .5rem; text-align: left; vertical-align: top; }
+  nav a { margin-right: 1rem; }
+  hr { margin: 3rem 0; border: 0; border-top: 1px solid #8886; }
+  .small { font-size: .88rem; opacity: .8; }
+</style>
+</head>
+<body>
+
+<nav><a href="#fr">Français</a><a href="#en">English</a></nav>
+
+<!-- ===================================================== FRANÇAIS ===================================================== -->
+<section id="fr" lang="fr">
+<h1>Veskate – Politique de confidentialité</h1>
+<p class="small">Dernière mise à jour : 7 décembre 2026</p>
+
+<p><strong>Veskate</strong> est une application Android qui se connecte en Bluetooth à une planche électrique équipée d'un contrôleur VESC
+(batterie, vitesse, températures, antivol, enregistrement de trajets). Cette page explique quelles données l'application utilise,
+où elles vont, et ce que vous pouvez en faire.</p>
+
+<h2>L'essentiel</h2>
+<ul>
+  <li>Pas de compte, pas de publicité, pas de statistiques d'usage, pas de rapport de plantage, aucun SDK tiers de suivi.</li>
+  <li>Vos trajets, vos réglages et les données de votre planche restent <strong>sur votre téléphone</strong>.</li>
+  <li>Rien ne quitte le téléphone <strong>sauf</strong> dans les cas listés ci-dessous (météo, cartes, partage public volontaire).</li>
+  <li>Nous ne vendons ni ne partageons aucune donnée personnelle à des fins commerciales.</li>
+</ul>
+
+<h2>Données utilisées et finalités</h2>
+<table>
+<tr><th>Donnée</th><th>Pourquoi</th><th>Où elle est</th></tr>
+<tr><td><strong>Bluetooth</strong> (recherche et connexion à votre planche)</td>
+    <td>Lire la batterie, la vitesse, les températures, l'état du contrôleur et du BMS ; allumer les lumières ; antivol.</td>
+    <td>Traité sur le téléphone. Rien n'est envoyé sur Internet.</td></tr>
+<tr><td><strong>Position précise (GPS)</strong></td>
+    <td>Enregistrer vos trajets (tracé, distance, vitesse) quand vous démarrez un ride ; repérer votre planche ; afficher la carte des rides publics autour de vous.</td>
+    <td>Trajets enregistrés <strong>uniquement sur le téléphone</strong>. Envoi à un tiers seulement dans les cas « Partage public », « Météo » et « Cartes » ci-dessous.</td></tr>
+<tr><td><strong>Capteurs du téléphone</strong> (baromètre, mouvement)</td>
+    <td>Altitude et dénivelé d'un trajet.</td>
+    <td>Sur le téléphone.</td></tr>
+<tr><td><strong>Données de la planche</strong> (tension, courant, températures, cellules, défauts)</td>
+    <td>Affichage, alertes, journal de chaque trajet, diagnostic.</td>
+    <td>Sur le téléphone (journaux de trajets).</td></tr>
+<tr><td><strong>Réglages</strong> (seuils, apparence, nom de la planche, profils de réglages)</td>
+    <td>Faire fonctionner l'application à votre façon.</td>
+    <td>Sur le téléphone. Vous pouvez les exporter dans un fichier que vous choisissez.</td></tr>
+<tr><td><strong>Notifications, vibreur, service au premier plan, écran allumé</strong></td>
+    <td>Garder la connexion à la planche et l'antivol actifs écran éteint, vous alerter.</td>
+    <td>Sur le téléphone.</td></tr>
+</table>
+
+<h2>Ce qui peut quitter votre téléphone</h2>
+
+<h3>1. Météo (Open-Meteo)</h3>
+<p>Pour afficher une alerte de pluie ou de froid, l'application interroge <a href="https://open-meteo.com">Open-Meteo</a>.
+Elle envoie <strong>uniquement votre position arrondie à 0,1°</strong> (environ 10 km) et quelques points voisins, sans identifiant.
+Open-Meteo voit, comme tout serveur, l'adresse IP de la connexion. Cela n'a lieu que lorsque l'application est ouverte à l'écran.</p>
+
+<h3>2. Cartes (OpenStreetMap)</h3>
+<p>Pour dessiner la carte d'un trajet ou des rides publics, l'application télécharge des tuiles de carte sur <code>tile.openstreetmap.org</code>.
+La requête contient les <strong>coordonnées des tuiles</strong> (la zone affichée, pas votre tracé) et votre adresse IP. Les tuiles sont gardées en cache sur le téléphone.</p>
+
+<h3>3. Noms de lieux (service de géocodage d'Android)</h3>
+<p>Pour donner un nom à un trajet (« Lyon → Villeurbanne »), l'application demande au service de géocodage du système Android le nom de la ville
+du <strong>point de départ et du point d'arrivée seulement</strong>. Ce service est fourni et géré par Android / Google Play Services, selon leurs propres règles.</p>
+
+<h3>4. Partage public d'un ride (facultatif, désactivé par défaut)</h3>
+<p>Si vous activez « Rendre ce ride public » (un accord vous est demandé la première fois, le partage est à refaire à chaque ride),
+l'application publie <strong>pendant le ride seulement</strong> : le <strong>nom affiché que vous avez choisi</strong> (pas votre vrai nom, « Rider » par défaut),
+votre <strong>position actuelle</strong>, votre <strong>vitesse</strong>, l'heure de départ et un <strong>identifiant aléatoire</strong> créé pour ce partage. Jamais l'historique du trajet.
+Les messages sont espacés (au plus toutes les 10 à 20 s). Tout s'arrête dès que vous coupez le partage ou terminez le ride.</p>
+<p>Ces données vont, selon votre choix dans l'application, soit à <strong>ntfy.sh</strong> (service public : <a href="https://ntfy.sh">ntfy.sh</a>, les messages ne sont pas conservés),
+soit à <strong>un serveur que vous avez vous-même configuré</strong> (« Mon serveur »). Elles sont visibles par les autres utilisateurs qui consultent les rides publics de votre zone
+(ou de votre groupe si vous avez défini un code de groupe). Le serveur voit votre adresse IP. Sur le serveur fourni avec le projet, un ride public expire après 2 minutes sans mise à jour et aucun historique n'est conservé.</p>
+<p>Pour consulter les rides publics autour de vous, l'application envoie aussi votre zone approximative (une case d'environ 20 km pour ntfy.sh, ou votre position pour votre serveur) afin de recevoir les rides proches.</p>
+
+<h3>5. Votre propre serveur</h3>
+<p>Si vous renseignez l'adresse d'un serveur, l'application crée une <strong>clé aléatoire propre à ce téléphone</strong>, rangée chiffrée dans le coffre de clés d'Android, et l'envoie à ce serveur pour vous identifier.
+Le responsable de ce serveur, c'est vous (ou la personne qui le gère) : vérifiez sa propre politique.</p>
+
+<h3>6. Liens que vous ouvrez</h3>
+<p>« Naviguer dans Maps » ouvre Google Maps avec la destination du ride : c'est votre action et les règles de Google s'appliquent alors.</p>
+
+<h2>Autorisations demandées</h2>
+<p>Bluetooth (recherche et connexion), position (précise et approximative : trajets, repérage), notifications, Internet (cas ci-dessus), service au premier plan
+(connexion et antivol écran éteint), vibreur, maintien de l'éveil, notification plein écran (alarme antivol). Aucune autorisation n'est utilisée à d'autres fins que celles décrites.
+Vous pouvez les retirer dans les réglages d'Android ; certaines fonctions ne marcheront alors plus.</p>
+
+<h2>Conservation et suppression</h2>
+<ul>
+  <li>Trajets, journaux, réglages : conservés sur le téléphone jusqu'à ce que vous supprimiez le ride ou désinstalliez l'application (ce qui efface tout).</li>
+  <li>Partage public : arrêtez-le dans l'application ; sur ntfy.sh les messages ne sont pas conservés ; sur le serveur du projet l'entrée expire en 2 minutes.</li>
+  <li>Open-Meteo, OpenStreetMap, ntfy.sh et Android conservent leurs propres journaux techniques (adresse IP) selon leurs politiques.</li>
+</ul>
+
+<h2>Enfants</h2>
+<p>L'application n'est pas destinée aux enfants de moins de 13 ans (ni de moins de 16 ans dans l'Union européenne) et ne collecte pas sciemment leurs données.</p>
+
+<h2>Sécurité</h2>
+<p>Les échanges avec un serveur se font en HTTPS. La clé de votre serveur est rangée dans le coffre de clés d'Android. L'application n'écrit rien dans la mémoire permanente de votre planche sans votre confirmation explicite.</p>
+
+<h2>Vos droits</h2>
+<p>Vos données étant sur votre téléphone, vous les contrôlez directement (suppression des rides, désinstallation). Pour ce qui concerne le partage public ou un serveur,
+vous pouvez demander l'accès, la rectification ou l'effacement des données qui vous concernent en écrivant à l'adresse ci-dessous. Si vous êtes dans l'Union européenne,
+vous pouvez aussi saisir votre autorité de protection des données (en France : la CNIL).</p>
+
+<h2>Modifications</h2>
+<p>Cette politique peut évoluer avec l'application. La date de mise à jour figure en haut de la page ; en cas de changement important, il est signalé dans la description de l'application.</p>
+
+<h2>Contact</h2>
+<p>Responsable : le développeur indépendant de Veskate.<br>
+Contact : <a href="https://github.com/Zapatt/veskate-privacy/issues">ouvrir un ticket sur GitHub</a> (les tickets sont publics : n'y mettez aucune donnée personnelle ; indiquez seulement que vous souhaitez être recontacté).</p>
+</section>
+
+<hr>
+
+<!-- ===================================================== ENGLISH ===================================================== -->
+<section id="en" lang="en">
+<h1>Veskate – Privacy policy</h1>
+<p class="small">Last updated: 7 December 2026</p>
+
+<p><strong>Veskate</strong> is an Android app that connects over Bluetooth to an electric board with a VESC controller
+(battery, speed, temperatures, anti-theft, ride recording). This page explains what data the app uses, where it goes, and what you can do about it.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>No account, no ads, no usage analytics, no crash reporting, no third-party tracking SDK.</li>
+  <li>Your rides, settings and board data stay <strong>on your phone</strong>.</li>
+  <li>Nothing leaves the phone <strong>except</strong> in the cases listed below (weather, maps, voluntary public sharing).</li>
+  <li>We do not sell personal data or share it for commercial purposes.</li>
+</ul>
+
+<h2>Data used and purposes</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it is</th></tr>
+<tr><td><strong>Bluetooth</strong> (scan and connection to your board)</td>
+    <td>Read battery, speed, temperatures, controller and BMS status; switch the lights; anti-theft.</td>
+    <td>Processed on the phone. Nothing is sent over the Internet.</td></tr>
+<tr><td><strong>Precise location (GPS)</strong></td>
+    <td>Record your rides (track, distance, speed) when you start one; locate your board; show the public rides map around you.</td>
+    <td>Recorded rides are stored <strong>on the phone only</strong>. Sent to a third party only in the “Public sharing”, “Weather” and “Maps” cases below.</td></tr>
+<tr><td><strong>Phone sensors</strong> (barometer, motion)</td>
+    <td>Altitude and elevation gain of a ride.</td>
+    <td>On the phone.</td></tr>
+<tr><td><strong>Board data</strong> (voltage, current, temperatures, cells, faults)</td>
+    <td>Display, alerts, per-ride log, diagnostics.</td>
+    <td>On the phone (ride logs).</td></tr>
+<tr><td><strong>Settings</strong> (thresholds, appearance, board name, tuning profiles)</td>
+    <td>Make the app work your way.</td>
+    <td>On the phone. You can export them to a file you choose.</td></tr>
+<tr><td><strong>Notifications, vibration, foreground service, screen-on</strong></td>
+    <td>Keep the board connection and anti-theft running with the screen off, alert you.</td>
+    <td>On the phone.</td></tr>
+</table>
+
+<h2>What can leave your phone</h2>
+
+<h3>1. Weather (Open-Meteo)</h3>
+<p>To show a rain or cold alert, the app queries <a href="https://open-meteo.com">Open-Meteo</a>. It sends <strong>only your location rounded to 0.1°</strong>
+(about 10 km) and a few neighbouring points, with no identifier. Like any server, Open-Meteo sees the IP address of the connection. This only happens while the app is open on screen.</p>
+
+<h3>2. Maps (OpenStreetMap)</h3>
+<p>To draw a ride map or the public rides map, the app downloads map tiles from <code>tile.openstreetmap.org</code>. The request contains the
+<strong>tile coordinates</strong> (the area shown, not your track) and your IP address. Tiles are cached on the phone.</p>
+
+<h3>3. Place names (Android geocoding service)</h3>
+<p>To name a ride (“Lyon → Villeurbanne”), the app asks Android's system geocoder for the town of the <strong>start and end points only</strong>.
+That service is provided and managed by Android / Google Play Services under their own rules.</p>
+
+<h3>4. Public ride sharing (optional, off by default)</h3>
+<p>If you turn on “Make this ride public” (you are asked to agree the first time, and sharing must be enabled again for each ride), the app publishes
+<strong>during the ride only</strong>: the <strong>display name you chose</strong> (not your real name; “Rider” by default), your <strong>current position</strong>, your <strong>speed</strong>,
+the start time and a <strong>random identifier</strong> created for that sharing session. Never the ride history. Messages are spaced out (at most every 10–20 s). Everything stops when you turn sharing off or end the ride.</p>
+<p>Depending on your choice in the app, this data goes either to <strong>ntfy.sh</strong> (public service: <a href="https://ntfy.sh">ntfy.sh</a>, messages are not stored) or to
+<strong>a server you configured yourself</strong> (“My server”). It is visible to other users viewing public rides in your area (or in your group, if you set a group code).
+The server sees your IP address. On the server shipped with the project, a public ride expires after 2 minutes without an update and no history is kept.</p>
+<p>To list public rides near you, the app also sends your approximate area (a cell of about 20 km for ntfy.sh, or your position for your own server) so it can receive nearby rides.</p>
+
+<h3>5. Your own server</h3>
+<p>If you enter a server address, the app creates a <strong>random key specific to this phone</strong>, stored encrypted in Android's keystore, and sends it to that server to identify you.
+The operator of that server is you (or whoever runs it): check its own policy.</p>
+
+<h3>6. Links you open</h3>
+<p>“Navigate in Maps” opens Google Maps with the ride's destination: that is your action, and Google's rules then apply.</p>
+
+<h2>Permissions requested</h2>
+<p>Bluetooth (scan and connect), location (precise and approximate: rides, locating the board), notifications, Internet (cases above), foreground service
+(connection and anti-theft with the screen off), vibration, keep-awake, full-screen notification (anti-theft alarm). No permission is used for any purpose other than those described.
+You can revoke them in Android settings; some features will then stop working.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li>Rides, logs, settings: kept on the phone until you delete the ride or uninstall the app (which erases everything).</li>
+  <li>Public sharing: stop it in the app; on ntfy.sh messages are not stored; on the project's server the entry expires after 2 minutes.</li>
+  <li>Open-Meteo, OpenStreetMap, ntfy.sh and Android keep their own technical logs (IP address) under their own policies.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not intended for children under 13 (or under 16 in the European Union) and does not knowingly collect their data.</p>
+
+<h2>Security</h2>
+<p>Exchanges with a server use HTTPS. Your server key is stored in Android's keystore. The app never writes to your board's permanent memory without your explicit confirmation.</p>
+
+<h2>Your rights</h2>
+<p>Since your data is on your phone, you control it directly (delete rides, uninstall). For public sharing or a server, you can ask for access, correction or deletion of data about you by writing to the address below.
+If you are in the European Union you may also contact your data protection authority.</p>
+
+<h2>Changes</h2>
+<p>This policy may change with the app. The update date is shown at the top; important changes are mentioned in the app's store description.</p>
+
+<h2>Contact</h2>
+<p>Controller: the independent developer of Veskate.<br>
+Contact: <a href="https://github.com/Zapatt/veskate-privacy/issues">open a GitHub issue</a> (issues are public: do not put any personal data in them; just say you would like to be contacted).</p>
+</section>
+
+</body>
+</html>
