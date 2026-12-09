@@ -22,7 +22,7 @@
 <!-- ===================================================== FRANÇAIS ===================================================== -->
 <section id="fr" lang="fr">
 <h1>Veskate – Politique de confidentialité</h1>
-<p class="small">Dernière mise à jour : 7 décembre 2026</p>
+<p class="small">Dernière mise à jour : 10 décembre 2026</p>
 
 <p><strong>Veskate</strong> est une application Android qui se connecte en Bluetooth à une planche électrique équipée d'un contrôleur VESC
 (batterie, vitesse, températures, antivol, enregistrement de trajets). Cette page explique quelles données l'application utilise,
@@ -87,6 +87,12 @@ soit à <strong>un serveur que vous avez vous-même configuré</strong> (« Mon 
 <h3>5. Votre propre serveur</h3>
 <p>Si vous renseignez l'adresse d'un serveur, l'application crée une <strong>clé aléatoire propre à ce téléphone</strong>, rangée chiffrée dans le coffre de clés d'Android, et l'envoie à ce serveur pour vous identifier.
 Le responsable de ce serveur, c'est vous (ou la personne qui le gère) : vérifiez sa propre politique.</p>
+<p><strong>Enregistrement de vos rides sur votre serveur (désactivé par défaut).</strong> Si, dans la fenêtre « Mon serveur », vous activez « Enregistrer mes rides sur mon serveur »,
+l'application envoie à ce serveur, après chaque ride terminé, <em>les chiffres</em> du ride : dates, lieu de départ (nom de la ville), position de départ arrondie au serveur à 0,1° (environ 10 km),
+distance, temps en mouvement, vitesses, dénivelé, énergie, nombre de nose dives, températures maximales, tension minimale, pourcentage de batterie au départ et à l'arrivée, ainsi que le modèle,
+le firmware et la version de Refloat de la planche et un identifiant de planche <em>haché</em> (l'adresse Bluetooth n'est pas envoyée). <strong>Jamais le tracé GPS ni le journal de télémétrie.</strong>
+Les rides déjà enregistrés sur le téléphone (jusqu'à un an) sont envoyés à l'activation. Supprimer un ride dans l'application le supprime aussi du serveur ; désactiver l'option arrête les envois.
+Sur le serveur fourni avec le projet, ces données sont conservées un an, ne sont visibles que de votre clé, et peuvent être effacées à tout moment.</p>
 
 <h3>6. Liens que vous ouvrez</h3>
 <p>« Naviguer dans Maps » ouvre Google Maps avec la destination du ride : c'est votre action et les règles de Google s'appliquent alors.</p>
@@ -127,7 +133,7 @@ Contact : <a href="https://github.com/Zapatt/veskate-privacy/issues">ouvrir un t
 <!-- ===================================================== ENGLISH ===================================================== -->
 <section id="en" lang="en">
 <h1>Veskate – Privacy policy</h1>
-<p class="small">Last updated: 7 December 2026</p>
+<p class="small">Last updated: 10 December 2026</p>
 
 <p><strong>Veskate</strong> is an Android app that connects over Bluetooth to an electric board with a VESC controller
 (battery, speed, temperatures, anti-theft, ride recording). This page explains what data the app uses, where it goes, and what you can do about it.</p>
@@ -189,6 +195,11 @@ The server sees your IP address. On the server shipped with the project, a publi
 <h3>5. Your own server</h3>
 <p>If you enter a server address, the app creates a <strong>random key specific to this phone</strong>, stored encrypted in Android's keystore, and sends it to that server to identify you.
 The operator of that server is you (or whoever runs it): check its own policy.</p>
+<p><strong>Saving your rides on your server (off by default).</strong> If, in the “My server” window, you turn on “Save my rides on my server”, the app sends that server, after each finished ride,
+<em>the figures</em> of the ride: dates, start place (city name), start position rounded by the server to 0.1° (about 10 km), distance, moving time, speeds, climb, energy, number of nose dives,
+maximum temperatures, minimum voltage, battery percentage at start and end, plus the board's model, firmware and Refloat version and a <em>hashed</em> board identifier (the Bluetooth address is not sent).
+<strong>Never the GPS route nor the telemetry log.</strong> Rides already stored on the phone (up to one year old) are sent when you turn it on. Deleting a ride in the app also deletes it from the server;
+turning the option off stops further uploads. On the server shipped with the project, this data is kept for one year, is visible only to your key, and can be erased at any time.</p>
 
 <h3>6. Links you open</h3>
 <p>“Navigate in Maps” opens Google Maps with the ride's destination: that is your action, and Google's rules then apply.</p>
