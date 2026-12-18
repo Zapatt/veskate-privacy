@@ -22,7 +22,7 @@
 <!-- ===================================================== FRANÇAIS ===================================================== -->
 <section id="fr" lang="fr">
 <h1>Veskate – Politique de confidentialité</h1>
-<p class="small">Dernière mise à jour : 13 décembre 2026</p>
+<p class="small">Dernière mise à jour : 18 décembre 2026</p>
 
 <p><strong>Veskate</strong> est une application Android qui se connecte en Bluetooth à une planche électrique équipée d'un contrôleur VESC
 (batterie, vitesse, températures, antivol, enregistrement de trajets). Cette page explique quelles données l'application utilise,
@@ -89,7 +89,7 @@ soit à <strong>un serveur que vous avez vous-même configuré</strong> (« Mon 
 Le responsable de ce serveur, c'est vous (ou la personne qui le gère) : vérifiez sa propre politique.</p>
 <p><strong>Enregistrement de vos rides sur votre serveur (désactivé par défaut).</strong> Si, dans la fenêtre « Mon serveur », vous activez « Enregistrer mes rides sur mon serveur »,
 l'application envoie à ce serveur, après chaque ride terminé, <em>les chiffres</em> du ride : dates, lieu de départ (nom de la ville), position de départ arrondie au serveur à 0,1° (environ 10 km),
-distance, temps en mouvement, vitesses, dénivelé, énergie, nombre de nose dives, températures maximales, tension minimale, pourcentage de batterie au départ et à l'arrivée, <strong>codes de défaut du contrôleur survenus pendant le ride (code et nombre d'occurrences)</strong>, ainsi que le modèle,
+distance, temps en mouvement, vitesses, dénivelé, énergie, nombre de nose dives, températures maximales, tension minimale, pourcentage de batterie au départ et à l'arrivée, <strong>codes de défaut du contrôleur survenus pendant le ride (code et nombre d'occurrences)</strong>, <strong>quelques mesures techniques de l'état du moteur et des capteurs de pied (une valeur médiane par ride : tension des capteurs, courants du moteur, constante des aimants, consommation et échauffement en croisière)</strong>, ainsi que le modèle,
 le firmware et la version de Refloat de la planche et un identifiant de planche <em>haché</em> (l'adresse Bluetooth n'est pas envoyée). <strong>Jamais le tracé GPS ni le journal de télémétrie.</strong>
 Les rides déjà enregistrés sur le téléphone (jusqu'à un an) sont envoyés à l'activation. Supprimer un ride dans l'application le supprime aussi du serveur ; désactiver l'option arrête les envois.
 Sur le serveur fourni avec le projet, ces données sont conservées un an, ne sont consultables dans l'application que par votre clé, et peuvent être effacées à tout moment. La personne qui gère le serveur dispose d'une page d'administration protégée par mot de passe qui n'affiche que des <strong>statistiques agrégées</strong> (totaux, répartitions par mois, par modèle de planche, par version de firmware et de Refloat, températures et tensions typiques, fréquence des codes de défaut) : les identifiants de ride, les clés et les identifiants de planche n'y apparaissent jamais. Cette page peut aussi présenter, installation par installation, les mêmes statistiques sous un <strong>identifiant technique aléatoire</strong> (sans nom, sans adresse e-mail, sans position précise).</p>
@@ -133,7 +133,7 @@ Contact : <a href="https://github.com/Zapatt/veskate-privacy/issues">ouvrir un t
 <!-- ===================================================== ENGLISH ===================================================== -->
 <section id="en" lang="en">
 <h1>Veskate – Privacy policy</h1>
-<p class="small">Last updated: 13 December 2026</p>
+<p class="small">Last updated: 18 December 2026</p>
 
 <p><strong>Veskate</strong> is an Android app that connects over Bluetooth to an electric board with a VESC controller
 (battery, speed, temperatures, anti-theft, ride recording). This page explains what data the app uses, where it goes, and what you can do about it.</p>
@@ -197,7 +197,7 @@ The server sees your IP address. On the server shipped with the project, a publi
 The operator of that server is you (or whoever runs it): check its own policy.</p>
 <p><strong>Saving your rides on your server (off by default).</strong> If, in the “My server” window, you turn on “Save my rides on my server”, the app sends that server, after each finished ride,
 <em>the figures</em> of the ride: dates, start place (city name), start position rounded by the server to 0.1° (about 10 km), distance, moving time, speeds, climb, energy, number of nose dives,
-maximum temperatures, minimum voltage, battery percentage at start and end, <strong>the controller fault codes that occurred during the ride (code and count)</strong>, plus the board's model, firmware and Refloat version and a <em>hashed</em> board identifier (the Bluetooth address is not sent).
+maximum temperatures, minimum voltage, battery percentage at start and end, <strong>the controller fault codes that occurred during the ride (code and count)</strong>, <strong>a few technical readings of the motor and the footpad sensors (one median value per ride: sensor voltages, motor currents, magnet constant, consumption and heating while cruising)</strong>, plus the board's model, firmware and Refloat version and a <em>hashed</em> board identifier (the Bluetooth address is not sent).
 <strong>Never the GPS route nor the telemetry log.</strong> Rides already stored on the phone (up to one year old) are sent when you turn it on. Deleting a ride in the app also deletes it from the server;
 turning the option off stops further uploads. On the server shipped with the project, this data is kept for one year, can be viewed in the app only with your key, and can be erased at any time. Whoever runs the server has a password-protected administration page that shows only <strong>aggregated statistics</strong> (totals, breakdowns by month, board model, firmware and Refloat version, typical temperatures and voltages, frequency of fault codes): ride identifiers, keys and board identifiers never appear there. That page can also show the same statistics installation by installation under a <strong>random technical identifier</strong> (no name, no email address, no precise location).</p>
 
